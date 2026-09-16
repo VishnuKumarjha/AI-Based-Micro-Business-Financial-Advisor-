@@ -1,1 +1,1 @@
-###AI-Based Micro-Business & Financial Advisor 
+AI-Based Micro-Business & Financial Advisor 
